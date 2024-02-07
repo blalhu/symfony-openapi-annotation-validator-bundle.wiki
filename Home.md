@@ -1,6 +1,7 @@
 # How to
 
 - https://packagist.org/about?type=composer
+- https://getcomposer.org/doc/05-repositories.md#path
 - https://cs.symfony.com/doc/ruleSets/PSR12.html -- looks like it would be enough, it shomehow could handle psr12 rules and also able to both fix and check the code:
   ```bash
   Available commands:
