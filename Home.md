@@ -14,8 +14,9 @@
   list-sets    List all available RuleSets.
   self-update  [selfupdate] Update php-cs-fixer.phar to the latest stable version.
   ```
-- https://mozillascience.github.io/working-open-workshop/
+-https://mozillascience.github.io/working-open-workshop/
 - https://contributing.md/how-to-build-contributing-md/
+- https://www.conventionalcommits.org/en/v1.0.0/
 - https://www.nobledesktop.com/learn/git/create-a-readme-file
 - https://www.freecodecamp.org/news/a-beginners-guide-to-git-what-is-a-changelog-and-how-to-generate-it/
 - https://www.freecodecamp.org/news/how-open-source-licenses-work-and-how-to-add-them-to-your-projects-34310c3cf94/
