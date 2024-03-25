@@ -33,5 +33,6 @@ https://mozillascience.github.io/working-open-workshop/
   | 2.7     | 5.3.9       | 5.6        | Symfony\Component\HttpKernel\Bundle\Bundle         |
   - https://symfony.com/releases
   - https://symfony.com/doc/current/bundles.html
+  - `devizzent/cebe-php-openapi dev-master requires symfony/yaml ^3.4 || ^4 || ^5 || ^6 || ^7 -> satisfiable by symfony/yaml[v3.4.0-BETA1, ..., 3.4.x-dev, v4.0.0-BETA1, ..., 4.4.x-dev, v5.0.0-BETA1, ..., 5.4.x-dev, v6.0.0-BETA1, ..., 6.4.x-dev, v7.0.0-BETA1, ..., 7.1.x-dev]`
 - https://datatracker.ietf.org/doc/html/rfc2119
 - https://semver.org/
